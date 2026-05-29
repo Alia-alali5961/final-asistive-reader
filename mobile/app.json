@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Assistive Reader",
+    "slug": "assistive-reader",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "assistive-reader",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Assistive Reader to use the camera for document and sign reading."
+        }
+      ],
+      "@react-native-voice/voice",
+      "expo-asset"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.assistivereader.app",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Assistive Reader uses speech recognition for voice commands.",
+        "NSMicrophoneUsageDescription": "Assistive Reader needs the microphone for voice commands."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.assistivereader.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
